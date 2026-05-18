@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+*.local
+
+# Environment variables
+.env
+.env.production
+.env.development
+
+# Editor/OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Firebase
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+
+# AI Studio
+firebase-applet-config.json

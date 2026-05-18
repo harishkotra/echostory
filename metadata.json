@@ -1,0 +1,6 @@
+{
+  "name": "EchoStory",
+  "description": "A collaborative voice-based multiplayer storytelling game where AI crafts the final saga.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

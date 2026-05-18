@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      (function() {
+        // Fix for "Uncaught TypeError: Cannot set property fetch of #<Window> which has only a getter"
+        try {
+          var f = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() { return f; },
+            set: function(v) { f = v; },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          try { window.fetch = window.fetch; } catch (e2) {}
+        }
+
+        // Fix for "Failed to read a named property 'ethereum' from 'Window': Blocked a frame with origin..."
+        // Libraries often probe for these properties, which can trigger cross-origin errors in iframes.
+        // Shadowing them on the local window prevents them from hitting problematic cross-origin lookups.
+        var props = ['ethereum', 'solana', 'bitcoin', 'web3', 'phantom', 'trustwallet', 'binance', 'bitkeep'];
+        props.forEach(function(p) {
+          try {
+            Object.defineProperty(window, p, {
+              value: undefined,
+              writable: true,
+              configurable: true,
+              enumerable: false // Keep it non-enumerable to be less intrusive
+            });
+          } catch (e) {}
+        });
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>EchoStory | Collaborative AI Storytelling</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
