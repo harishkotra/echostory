@@ -2,6 +2,10 @@
 
 EchoStory is a collaborative voice-first storytelling experience. Friends join a "Circle," contribute voice fragments of a story, and watch as Gemini AI weaves their fragments into a cohesive chronicle with a generated storyboard.
 
+<img width="1070" height="1050" alt="Screenshot at May 18 23-43-17" src="https://github.com/user-attachments/assets/df841a8c-71fd-4902-85c3-16800fd86aa0" />
+<img width="1070" height="1053" alt="Screenshot at May 18 23-43-26" src="https://github.com/user-attachments/assets/ed8544a2-54a2-4f50-b8ee-912acb656a02" />
+
+
 ## Features
 
 - **Voice-First Interaction**: Record your piece of the legend using standard Web Speech API and MediaRecorder.
